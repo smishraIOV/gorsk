@@ -3,7 +3,7 @@ module github.com/smishraIOV/gorsk
 go 1.24.0
 
 require (
-	github.com/ethereum-optimism/optimism v0.0.0
+	github.com/ethereum-optimism/optimism v1.19.0
 	github.com/ethereum/go-ethereum v1.17.0
 	github.com/stretchr/testify v1.11.1
 	golang.org/x/crypto v0.46.0
@@ -80,9 +80,4 @@ require (
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
 
-// replace github.com/ethereum/go-ethereum => ../op-geth
-// replace github.com/ethereum-optimism/optimism => ../optimism
-
 replace github.com/ethereum/go-ethereum => github.com/ethereum-optimism/op-geth v1.101702.2-rc.2
-
-replace github.com/ethereum-optimism/optimism => github.com/jurajpiar/optimism v1.17.1-0.20260528111215-260e677c651c
