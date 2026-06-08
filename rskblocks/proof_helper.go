@@ -27,7 +27,7 @@ import (
 	"bytes"
 	"fmt"
 
-	"github.com/ethereum-optimism/optimism/op-service/rsk/gorsk/rsktrie"
+	"github.com/smishraIOV/gorsk/rsktrie"
 
 	"github.com/ethereum/go-ethereum/common"
 	"github.com/ethereum/go-ethereum/rlp"
